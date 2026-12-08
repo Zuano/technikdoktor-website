@@ -34,6 +34,9 @@
     <!-- Geo Meta Tags -->
     <meta name="geo.region" content="AT-4">
     <meta name="geo.placename" content="Linz, Oberösterreich">
+    <!-- Load hero image early (largest element on screen) / Startbild früh laden (größtes Element) -->
+    <link rel="preload" as="image" type="image/webp" href="Fernseher-768.webp" media="(max-width: 768px)" fetchpriority="high">
+    <link rel="preload" as="image" type="image/webp" href="Fernseher.webp" media="(min-width: 769px)" fetchpriority="high">
     <link rel="stylesheet" href="fonts/fonts.css">
     <style>
         *, *::before, *::after {
@@ -122,6 +125,12 @@
         .hero-bg {
             position: absolute; inset: 0; z-index: 0;
             background: url('Fernseher.jpg') center/cover no-repeat;
+            /* WebP first (much smaller), JPG as fallback / Zuerst WebP (viel kleiner), JPG als Ersatz */
+            background-image: image-set(url('Fernseher.webp') type('image/webp'), url('Fernseher.jpg') type('image/jpeg'));
+        }
+        @media (max-width: 768px) {
+            /* Smaller hero image for phones / Kleineres Startbild fürs Handy */
+            .hero-bg { background-image: image-set(url('Fernseher-768.webp') type('image/webp'), url('Fernseher.jpg') type('image/jpeg')); }
         }
         .hero-bg::after {
             content: ''; position: absolute; inset: 0;
