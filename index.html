@@ -293,6 +293,11 @@
         .price-row:last-child { border-bottom: none; }
         .price-label { font-size: 1rem; }
         .price-value { font-weight: 700; font-size: 1.1rem; color: var(--color-accent-dark); }
+        .price-subtitle { font-size: 1.25rem !important; }
+        .price-intro { font-size: 0.95rem; margin-bottom: 16px !important; }
+        .price-intro a { color: var(--color-accent-dark); font-weight: 600; }
+        .price-row { gap: 16px; }
+        .price-row .price-value { white-space: nowrap; }
         .price-note {
             background: var(--color-warm); padding: 16px 20px;
             border-radius: var(--radius-sm); font-size: 0.9rem;
@@ -494,7 +499,7 @@
             <div class="about-text fade-in">
                 <span class="section-label">Über mich</span>
                 <h2 class="section-title">Persönliche Technik-Hilfe mit Herz</h2>
-                <p class="section-subtitle">Seit 1998 helfe ich Menschen in Oberösterreich bei allen technischen Fragen – direkt bei Ihnen zu Hause. Seit Juli 2025 habe ich bereits über 360 Aufträge erfolgreich erledigt. Ob Computer, Smartphone, Netzwerk oder Smart-Home: Ich erkläre alles verständlich und nehme mir Zeit für Ihre Anliegen.</p>
+                <p class="section-subtitle">Seit 1998 helfe ich Menschen in Oberösterreich bei allen technischen Fragen – direkt bei Ihnen zu Hause. Mein Unternehmen gibt es seit 2025, seit Juli 2025 habe ich bereits über 360 Aufträge erfolgreich erledigt. Ob Computer, Smartphone, Netzwerk oder Smart-Home: Ich erkläre alles verständlich und nehme mir Zeit für Ihre Anliegen.</p>
                 <div class="about-features">
                     <div class="about-feature">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M5 13l4 4L19 7"/></svg>
@@ -506,7 +511,7 @@
                     </div>
                     <div class="about-feature">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M5 13l4 4L19 7"/></svg>
-                        Hausbesuch ohne Aufpreis in Linz
+                        Fixe Anfahrt in Linz: 10 €
                     </div>
                     <div class="about-feature">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M5 13l4 4L19 7"/></svg>
@@ -527,6 +532,14 @@
             <p class="section-subtitle">Von Smartphone bis Smart-Home – ich kümmere mich um Ihre gesamte Technik.</p>
         </div>
         <div class="services-grid">
+            <div class="service-card fade-in">
+                <div class="service-icon">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="11" r="2.5"/><path d="M4.5 17a3.5 3.5 0 017 0M14 9h5M14 13h5"/></svg>
+                </div>
+                <h3>ID Austria</h3>
+                <p>Am Handy einrichten, aufs neue Handy mitnehmen und Hilfe, wenn die Anmeldung nicht klappt.</p>
+                <a href="id-austria-hilfe.html" class="service-link">Hilfe mit der ID Austria →</a>
+            </div>
             <div class="service-card fade-in">
                 <div class="service-icon">
                     <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
@@ -632,6 +645,31 @@
                     <span class="price-value">nach Entfernung</span>
                 </div>
             </div>
+            <h3 class="price-subtitle">Was kostet zum Beispiel …</h3>
+            <p class="price-intro">Drucker, Notebook und Fernseher sind Pauschalen, egal wie lange es dauert. Die anderen Preise sind unverbindliche Richtwerte. Die Anfahrt kommt dazu.</p>
+            <div class="price-rows">
+                <div class="price-row">
+                    <span class="price-label">Neuen Drucker einrichten</span>
+                    <span class="price-value">76 €</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-label">Neues Notebook einrichten</span>
+                    <span class="price-value">76 €</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-label">Neuen Fernseher einrichten</span>
+                    <span class="price-value">76 €</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-label">Neuen Router einrichten</span>
+                    <span class="price-value">76 bis 152 €</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-label">Umzug auf Linux</span>
+                    <span class="price-value">ca. 152 €</span>
+                </div>
+            </div>
+            <p class="price-intro"><a href="preise.html">Alle Preise und was dabei ist →</a></p>
             <a href="tel:+4368110580336" class="btn btn-green" style="width: 100%; justify-content: center;">
                 <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
                 Jetzt Termin vereinbaren
@@ -688,45 +726,51 @@
         <div class="faq-list fade-in">
             <details class="faq-item">
                 <summary>Was kostet ein Hausbesuch?</summary>
-                <div class="faq-answer">
-                    <p>Die Mindestverrechnungsdauer beträgt 30 Minuten und kostet 38 €, jede weitere angefangene Viertelstunde 19 €. Dazu kommt die Anfahrt. Umsatzsteuer wird keine berechnet (Kleinunternehmerregelung).</p>
-                </div>
+                <div class="faq-answer"><p>Die ersten 30 Minuten kosten 38 €, jede weitere angefangene Viertelstunde 19 €. Eine Stunde kostet also 76 €, dazu kommen in Linz 10 € Anfahrt. Für häufige Einrichtungen gibt es Pauschalen, siehe <a href="preise.html">Preisliste</a>. Umsatzsteuer wird keine berechnet (Kleinunternehmerregelung).</p></div>
             </details>
             <details class="faq-item">
                 <summary>Was kostet die Anfahrt?</summary>
-                <div class="faq-answer">
-                    <p>In Linz (4020, 4030, 4040) pauschal 10 €. Außerhalb von Linz richtet sich die Anfahrt nach der Entfernung – den Betrag nenne ich Ihnen vorab am Telefon.</p>
-                </div>
+                <div class="faq-answer"><p>In Linz (4020, 4030, 4040) pauschal 10 €. Außerhalb von Linz richtet sich die Anfahrt nach der Entfernung – den Betrag nenne ich Ihnen vorab am Telefon.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>Wann haben Sie Zeit?</summary>
+                <div class="faq-answer"><p>Termine gibt es nach Vereinbarung, auch am Wochenende. Rufen Sie mich an, dann sage ich Ihnen, wann der nächste Termin frei ist.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>Was ist, wenn sich das Problem nicht lösen lässt?</summary>
+                <div class="faq-answer"><p>Verrechnet wird meine Arbeitszeit. Eine Erfolgsgarantie kann ich nicht geben, weil manches am Gerät oder am Anbieter liegt. Ich sage Ihnen offen, wenn es keinen Sinn hat, weiterzumachen.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>Reparieren Sie auch Geräte?</summary>
+                <div class="faq-answer"><p>Nein. Ist ein Gerät kaputt, berate ich Sie, ob sich ein Fachbetrieb oder ein Neukauf lohnt.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>Was ist mit meinen Passwörtern?</summary>
+                <div class="faq-answer"><p>Halten Sie sie beim Termin bereit und tippen Sie sie am besten selbst ein. Bitte schicken Sie mir keine Passwörter per E-Mail.</p></div>
             </details>
             <details class="faq-item">
                 <summary>Kommen Sie auch nach Wels, Leonding oder Traun?</summary>
-                <div class="faq-answer">
-                    <p>Ja. Ich komme nach Linz, Leonding, Traun, Wels, Eferding und in alle anderen Orte in Oberösterreich. Andere Bundesländer auf Anfrage.</p>
-                </div>
+                <div class="faq-answer"><p>Ja. Ich komme nach Linz, Leonding, Traun, Wels, Eferding und in alle anderen Orte in Oberösterreich. Andere Bundesländer auf Anfrage.</p></div>
             </details>
             <details class="faq-item">
                 <summary>Wie bezahle ich?</summary>
-                <div class="faq-answer">
-                    <p>Bezahlt wird nach der Leistung – bar oder nach Vereinbarung per Überweisung.</p>
-                </div>
+                <div class="faq-answer"><p>Bezahlt wird nach der Leistung – bar oder nach Vereinbarung per Überweisung.</p></div>
             </details>
             <details class="faq-item">
                 <summary>Kann ich einen Termin wieder absagen?</summary>
-                <div class="faq-answer">
-                    <p>Ja, bis 3 Stunden vor dem Termin kostenlos per Telefon. Bei späterer Absage oder wenn niemand da ist, verrechne ich den Mindesttarif und gegebenenfalls die Anfahrt.</p>
-                </div>
+                <div class="faq-answer"><p>Ja, bis 3 Stunden vor dem Termin kostenlos per Telefon. Bei späterer Absage oder wenn niemand da ist, verrechne ich den Mindesttarif und gegebenenfalls die Anfahrt.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>Seit wann gibt es Technikkenner?</summary>
+                <div class="faq-answer"><p>Ich helfe Menschen seit 1998 bei ihrer Technik. Mein Unternehmen LinguaFlow e.U. gibt es seit 2025, Technikkenner ist der Name für meine Hausbesuche.</p></div>
             </details>
             <details class="faq-item">
                 <summary>Helfen Sie auch Menschen ohne Technikkenntnisse?</summary>
-                <div class="faq-answer">
-                    <p>Ja. Ich erkläre alles geduldig, verständlich und ohne Fachchinesisch – direkt bei Ihnen zu Hause. Zum Beispiel bei der <a href="handy-tablet-hilfe.html">Handy- und Tablet-Hilfe</a>.</p>
-                </div>
+                <div class="faq-answer"><p>Ja. Ich erkläre alles geduldig, verständlich und ohne Fachchinesisch – direkt bei Ihnen zu Hause. Zum Beispiel bei der <a href="handy-tablet-hilfe.html">Handy- und Tablet-Hilfe</a>.</p></div>
             </details>
             <details class="faq-item">
                 <summary>Wobei helfen Sie genau?</summary>
-                <div class="faq-answer">
-                    <p>Bei fast allem rund um Ihre Technik zu Hause: <a href="computerhilfe-linz.html">Computerhilfe</a>, <a href="handy-tablet-hilfe.html">Handy und Tablet</a>, <a href="wlan-internet-einrichten.html">WLAN und Internet</a>, <a href="drucker-einrichten.html">Drucker einrichten</a>, aber auch Fernseher, Datensicherung und Smart Home. Alle Bereiche finden Sie unter <a href="#services">Leistungen</a>.</p>
-                </div>
+                <div class="faq-answer"><p>Bei fast allem rund um Ihre Technik zu Hause: <a href="computerhilfe-linz.html">Computerhilfe</a>, <a href="handy-tablet-hilfe.html">Handy und Tablet</a>, <a href="wlan-internet-einrichten.html">WLAN und Internet</a>, <a href="drucker-einrichten.html">Drucker einrichten</a>, aber auch Fernseher, Datensicherung und Smart Home. Alle Bereiche finden Sie unter <a href="#services">Leistungen</a>.</p></div>
             </details>
         </div>
     </div>
@@ -901,17 +945,106 @@
 <!-- FAQ for search engines and AI answers, same text as the visible FAQ above / FAQ für Suchmaschinen und KI-Antworten, gleicher Text wie die sichtbaren Fragen oben -->
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    { "@type": "Question", "name": "Was kostet ein Hausbesuch?", "acceptedAnswer": { "@type": "Answer", "text": "Die Mindestverrechnungsdauer beträgt 30 Minuten und kostet 38 €, jede weitere angefangene Viertelstunde 19 €. Dazu kommt die Anfahrt. Umsatzsteuer wird keine berechnet (Kleinunternehmerregelung)." } },
-    { "@type": "Question", "name": "Was kostet die Anfahrt?", "acceptedAnswer": { "@type": "Answer", "text": "In Linz (4020, 4030, 4040) pauschal 10 €. Außerhalb von Linz richtet sich die Anfahrt nach der Entfernung – den Betrag nenne ich Ihnen vorab am Telefon." } },
-    { "@type": "Question", "name": "Kommen Sie auch nach Wels, Leonding oder Traun?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Ich komme nach Linz, Leonding, Traun, Wels, Eferding und in alle anderen Orte in Oberösterreich. Andere Bundesländer auf Anfrage." } },
-    { "@type": "Question", "name": "Wie bezahle ich?", "acceptedAnswer": { "@type": "Answer", "text": "Bezahlt wird nach der Leistung – bar oder nach Vereinbarung per Überweisung." } },
-    { "@type": "Question", "name": "Kann ich einen Termin wieder absagen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja, bis 3 Stunden vor dem Termin kostenlos per Telefon. Bei späterer Absage oder wenn niemand da ist, verrechne ich den Mindesttarif und gegebenenfalls die Anfahrt." } },
-    { "@type": "Question", "name": "Helfen Sie auch Menschen ohne Technikkenntnisse?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Ich erkläre alles geduldig, verständlich und ohne Fachchinesisch – direkt bei Ihnen zu Hause. Zum Beispiel bei der Handy- und Tablet-Hilfe." } },
-    { "@type": "Question", "name": "Wobei helfen Sie genau?", "acceptedAnswer": { "@type": "Answer", "text": "Bei fast allem rund um Ihre Technik zu Hause: Computerhilfe, Handy und Tablet, WLAN und Internet, Drucker einrichten, aber auch Fernseher, Datensicherung und Smart Home." } }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Was kostet ein Hausbesuch?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Die ersten 30 Minuten kosten 38 €, jede weitere angefangene Viertelstunde 19 €. Eine Stunde kostet also 76 €, dazu kommen in Linz 10 € Anfahrt. Für häufige Einrichtungen gibt es Pauschalen, siehe Preisliste. Umsatzsteuer wird keine berechnet (Kleinunternehmerregelung)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Was kostet die Anfahrt?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In Linz (4020, 4030, 4040) pauschal 10 €. Außerhalb von Linz richtet sich die Anfahrt nach der Entfernung – den Betrag nenne ich Ihnen vorab am Telefon."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wann haben Sie Zeit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Termine gibt es nach Vereinbarung, auch am Wochenende. Rufen Sie mich an, dann sage ich Ihnen, wann der nächste Termin frei ist."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Was ist, wenn sich das Problem nicht lösen lässt?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Verrechnet wird meine Arbeitszeit. Eine Erfolgsgarantie kann ich nicht geben, weil manches am Gerät oder am Anbieter liegt. Ich sage Ihnen offen, wenn es keinen Sinn hat, weiterzumachen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Reparieren Sie auch Geräte?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nein. Ist ein Gerät kaputt, berate ich Sie, ob sich ein Fachbetrieb oder ein Neukauf lohnt."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Was ist mit meinen Passwörtern?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Halten Sie sie beim Termin bereit und tippen Sie sie am besten selbst ein. Bitte schicken Sie mir keine Passwörter per E-Mail."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kommen Sie auch nach Wels, Leonding oder Traun?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Ich komme nach Linz, Leonding, Traun, Wels, Eferding und in alle anderen Orte in Oberösterreich. Andere Bundesländer auf Anfrage."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wie bezahle ich?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Bezahlt wird nach der Leistung – bar oder nach Vereinbarung per Überweisung."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann ich einen Termin wieder absagen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja, bis 3 Stunden vor dem Termin kostenlos per Telefon. Bei späterer Absage oder wenn niemand da ist, verrechne ich den Mindesttarif und gegebenenfalls die Anfahrt."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Seit wann gibt es Technikkenner?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ich helfe Menschen seit 1998 bei ihrer Technik. Mein Unternehmen LinguaFlow e.U. gibt es seit 2025, Technikkenner ist der Name für meine Hausbesuche."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Helfen Sie auch Menschen ohne Technikkenntnisse?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Ich erkläre alles geduldig, verständlich und ohne Fachchinesisch – direkt bei Ihnen zu Hause. Zum Beispiel bei der Handy- und Tablet-Hilfe."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wobei helfen Sie genau?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Bei fast allem rund um Ihre Technik zu Hause: Computerhilfe, Handy und Tablet, WLAN und Internet, Drucker einrichten, aber auch Fernseher, Datensicherung und Smart Home. Alle Bereiche finden Sie unter Leistungen."
+   }
+  }
+ ]
 }
 </script>
 
